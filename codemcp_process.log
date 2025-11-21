@@ -1,0 +1,8 @@
+[2025-11-21 16:35:10] [SUCCESS] 本地测试: MCP服务器成功启动并获取到12个工具
+- 测试命令: python3 mcp_local_tester.py --command "/Users/liuzhi/Desktop/notest-l1-another/.venv/bin/python" --args "-m codemcp"
+- 工具列表: chmod, mv, rm, edit_file, glob, grep, init_project, ls, read_file, run_command, think, write_file
+- 测试结果: ✅ 所有测试通过！MCP服务器可以正常调用list_tools
+- 支持协议: stdio
+- 项目类型: Python项目（uvx打包）
+- 包名: iflow-mcp_codemcp
+- 入口点: codemcp:cli
